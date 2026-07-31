@@ -79,7 +79,7 @@ O projeto implementa um CRUD completo de cursos, seguindo uma arquitetura organi
 ### Clone o projeto
 
 ```bash
-git clone https://github.com/julioorj/api_cursos.git
+git clone https://github.com/julionxp/api_cursos.git
 ```
 
 ---
