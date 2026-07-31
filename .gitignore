@@ -1,0 +1,41 @@
+# Environment Variables & Secrets (CRITICAL)
+.env
+.env.[a-zA-Z]*
+!.env.example
+secrets.json
+
+# Python Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python Byte-compiled / Optimized Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database Files (SQLite, etc.)
+*.sqlite3
+*.db
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Text Editors / IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
