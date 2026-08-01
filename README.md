@@ -1,12 +1,12 @@
-# 🚀 Cursos API - FastAPI + SQLAlchemy
+# 🚀 Courses API - FastAPI + SQLAlchemy
 
-Uma API REST desenvolvida com **FastAPI**, utilizando **SQLAlchemy Assíncrono** e **PostgreSQL**, criada com o objetivo de praticar conceitos de desenvolvimento backend moderno.
+A REST API built with **FastAPI**, using **Asynchronous SQLAlchemy** and **PostgreSQL**, created to practice modern backend development concepts.
 
-O projeto implementa um CRUD completo de cursos, seguindo uma arquitetura organizada em camadas e utilizando boas práticas de organização de código.
+This project implements a complete CRUD for courses, following a layered architecture and applying clean code organization and best practices.
 
 ---
 
-## 🛠 Tecnologias
+## 🛠 Technologies
 
 - Python 3.x
 - FastAPI
@@ -19,7 +19,7 @@ O projeto implementa um CRUD completo de cursos, seguindo uma arquitetura organi
 
 ---
 
-## 📂 Estrutura do Projeto
+## 📂 Project Structure
 
 ```text
 .
@@ -49,34 +49,34 @@ O projeto implementa um CRUD completo de cursos, seguindo uma arquitetura organi
 
 ---
 
-## 📌 Funcionalidades
+## 📌 Features
 
-- ✅ CRUD completo de cursos
-- ✅ Banco de dados PostgreSQL
-- ✅ SQLAlchemy Assíncrono
-- ✅ Validação de dados com Pydantic
-- ✅ Dependency Injection com FastAPI
-- ✅ Organização em camadas
-- ✅ Versionamento da API (`/api/v1`)
-- ✅ Docker para o banco de dados
+- ✅ Complete Course CRUD
+- ✅ PostgreSQL database
+- ✅ Asynchronous SQLAlchemy
+- ✅ Data validation with Pydantic
+- ✅ Dependency Injection with FastAPI
+- ✅ Layered architecture
+- ✅ API versioning (`/api/v1`)
+- ✅ Dockerized PostgreSQL database
 
 ---
 
 ## 📖 Endpoints
 
-| Método | Endpoint | Descrição |
-|---------|----------|-----------|
-| GET | `/api/v1/cursos` | Lista todos os cursos |
-| GET | `/api/v1/cursos/{id}` | Busca um curso pelo ID |
-| POST | `/api/v1/cursos` | Cria um novo curso |
-| PUT | `/api/v1/cursos/{id}` | Atualiza um curso |
-| DELETE | `/api/v1/cursos/{id}` | Remove um curso |
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/v1/cursos` | Retrieve all courses |
+| GET | `/api/v1/cursos/{id}` | Retrieve a course by ID |
+| POST | `/api/v1/cursos` | Create a new course |
+| PUT | `/api/v1/cursos/{id}` | Update a course |
+| DELETE | `/api/v1/cursos/{id}` | Delete a course |
 
 ---
 
-## ▶ Como executar
+## ▶ Getting Started
 
-### Clone o projeto
+### Clone the repository
 
 ```bash
 git clone https://github.com/julionxp/api_cursos.git
@@ -84,7 +84,7 @@ git clone https://github.com/julionxp/api_cursos.git
 
 ---
 
-### Instale as dependências
+### Install dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -92,7 +92,7 @@ pip install -r requirements.txt
 
 ---
 
-### Inicie o PostgreSQL
+### Start PostgreSQL
 
 ```bash
 docker-compose up -d
@@ -100,7 +100,7 @@ docker-compose up -d
 
 ---
 
-### Crie as tabelas
+### Create the database tables
 
 ```bash
 python criar_tabelas.py
@@ -108,13 +108,13 @@ python criar_tabelas.py
 
 ---
 
-### Execute a API
+### Run the API
 
 ```bash
 python main.py
 ```
 
-ou
+or
 
 ```bash
 uvicorn main:app --reload
@@ -122,11 +122,11 @@ uvicorn main:app --reload
 
 ---
 
-## 📚 Conceitos praticados
+## 📚 Concepts Covered
 
-- Desenvolvimento de APIs REST
-- Arquitetura em camadas
-- Organização de projetos FastAPI
+- REST API development
+- Layered architecture
+- FastAPI project organization
 - SQLAlchemy ORM
 - AsyncEngine
 - AsyncSession
@@ -134,71 +134,71 @@ uvicorn main:app --reload
 - Dependency Injection
 - Models
 - Schemas
-- CRUD
-- ORM
+- CRUD operations
+- Object Relational Mapping (ORM)
 - Docker
 - PostgreSQL
-- Versionamento de API
+- API versioning
 
 ---
 
-## 🔄 Fluxo da aplicação
+## 🔄 Application Flow
 
 ```text
-Cliente
+Client
 
-    │
+   │
 
-    ▼
+   ▼
 
 FastAPI
 
-    │
+   │
 
-    ▼
+   ▼
 
 Endpoint
 
-    │
+   │
 
-    ▼
+   ▼
 
 Schema (Pydantic)
 
-    │
+   │
 
-    ▼
+   ▼
 
 Model (SQLAlchemy)
 
-    │
+   │
 
-    ▼
+   ▼
 
 PostgreSQL
 
-    │
+   │
 
-    ▼
+   ▼
 
-Resposta para o cliente
+Response to the client
 ```
 
 ---
 
-## 📌 Próximos passos
+## 📌 Next Steps
 
-Este projeto ainda está em desenvolvimento.
+This project is still under development.
 
-Funcionalidades planejadas:
+Planned features:
 
-- 🔐 Autenticação com JWT
-- 👤 Autorização baseada em usuários
-- 📄 Paginação
-- 🔎 Filtros de busca
-- 📑 Documentação mais completa
-- 🧪 Testes automatizados
-- ☁ Deploy da aplicação
+- 🔐 JWT Authentication
+- 👤 User-based Authorization
+- 📄 Pagination
+- 🔎 Search Filters
+- 📑 Improved API Documentation
+- 🧪 Automated Tests
+- ☁ Application Deployment
 
 ---
 
