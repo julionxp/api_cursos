@@ -202,8 +202,8 @@ Planned features:
 
 ---
 
-## 🎯 Objetivo
+## 🎯 Project Goal
 
-Este projeto foi desenvolvido como parte dos meus estudos em desenvolvimento backend utilizando FastAPI e SQLAlchemy, com foco em compreender desde a criação da API até a comunicação assíncrona com o banco de dados.
+This project was developed as part of my backend development studies using FastAPI and SQLAlchemy, focusing on understanding the entire process of building REST APIs, from project structure to asynchronous database communication.
 
-O objetivo é evoluí-lo gradualmente adicionando autenticação, autorização, testes e deploy para simular uma aplicação utilizada em ambiente de produção.
+The goal is to gradually enhance the project by adding authentication, authorization, automated testing, and deployment, bringing it closer to a production-ready application.

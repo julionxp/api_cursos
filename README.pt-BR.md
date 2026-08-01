@@ -147,39 +147,39 @@ uvicorn main:app --reload
 ```text
 Cliente
 
-    │
+   │
 
-    ▼
+   ▼
 
 FastAPI
 
-    │
+   │
 
-    ▼
+   ▼
 
 Endpoint
 
-    │
+   │
 
-    ▼
+   ▼
 
 Schema (Pydantic)
 
-    │
+   │
 
-    ▼
+   ▼
 
 Model (SQLAlchemy)
 
-    │
+   │
 
-    ▼
+   ▼
 
 PostgreSQL
 
-    │
+   │
 
-    ▼
+   ▼
 
 Resposta para o cliente
 ```
